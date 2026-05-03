@@ -1,0 +1,163 @@
+*{  
+    padding: 0;  
+    margin: 0;  
+    border: 0;  
+    text-decoration: none;  
+}  
+     
+:focus,:active{outline: none;}  
+a:focus,a:active{outline: none;}  
+     
+nav,footer,header,aside{display: block;}  
+     
+:root{  
+    --boss: rgb(160, 160, 160);  
+    --colors: rgb(210, 198, 198);  
+}   
+     
+input,button,textarea{font-family:inherit;}  
+     
+input::-ms-clear{display: none;}  
+button{cursor: pointer;}  
+button::-moz-focus-inner {padding:0;border:0;}  
+a, a:visited{text-decoration: none;}  
+a:hover{text-decoration: none;}  
+ul li{list-style: none;}  
+img{vertical-align: top;}  
+     
+h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight: 400;}  
+     
+html{  
+    scroll-behavior: smooth;  
+}
+
+/* body */
+
+
+
+body{
+    max-width: 1200px;
+}
+
+
+
+/* header */
+
+
+
+.header{
+
+}
+
+.header__box {
+    border: 1px solid #000;
+    display: flex;
+    height: 120px;
+    background: lightblue;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 8px;
+}
+.header__img {
+    width: 70px;
+    height: 70px;
+    border: 1px dashed #000;
+}
+.header__nav {
+}
+.header__nav-link {
+}
+
+
+
+/* main */
+
+
+
+.main {
+}
+.main__hero {
+    height: 200px;
+    border: 1px dashed #000;
+    background-color: lightgreen;
+    margin-bottom: 8px;
+}
+.main__hero-title {
+
+}
+.main__hero-txt {
+}
+
+
+
+/* about */
+
+
+
+.about {
+    height: 150px;
+    background-color: lightcoral;
+    border: 1px dashed #000;
+    margin-bottom: 8px;
+}
+
+
+
+/* gallery */
+
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+
+    background-color: lightblue;
+    border: 1px dashed #000;
+    padding: 12px;
+}
+
+.gallery__title {
+    grid-column: 1 / -1;
+    font-size: large;
+}
+
+
+
+.card {
+    background: #9ec3d6;
+    height: 120px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 10px;
+}
+.featured {
+    grid-column: span 2;
+    height: 180px;
+}
+.card__btn {
+    background: #1976a5;
+    color: white;
+    padding: 8px;
+}
+
+
+/* footer */
+
+
+.footer{
+    height: 150px;
+    display: flex;
+    
+    border: 1px solid #000;
+    background-color: lightslategray;
+}
+
+
+
+.footer-link {
+    font-size: large;
+}
